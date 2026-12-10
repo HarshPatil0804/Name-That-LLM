@@ -1,0 +1,15 @@
+# Data / artifacts
+.hf_cache/
+.venv/
+artifacts/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Kaggle outputs
+submissions/*.parquet
+!submissions/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+# Local development (Windows / Linux / macOS)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+pyarrow>=14.0
+
+# Transformer member (CPU works; CUDA strongly recommended). Install the CUDA
+# build to match your driver, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+torch>=2.4
+transformers>=4.44
+huggingface-hub>=0.24
